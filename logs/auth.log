@@ -1,0 +1,18 @@
+Aug  5 08:01:10 ubuntu-server sshd[1204]: Invalid user hacker from 192.168.1.100 port 50123 ssh2
+Aug  5 08:01:12 ubuntu-server sshd[1204]: Failed password for invalid user hacker from 192.168.1.100 port 50123 ssh2
+Aug  5 08:05:22 ubuntu-server sshd[1210]: Accepted password for root from 192.168.1.5 port 49211 ssh2
+Aug  5 08:05:22 ubuntu-server sshd[1210]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Aug  5 08:10:00 ubuntu-server sshd[1225]: Failed password for invalid user admin from 192.168.1.10 port 40001 ssh2
+Aug  5 08:10:15 ubuntu-server sshd[1225]: Failed password for invalid user admin from 192.168.1.10 port 40002 ssh2
+Aug  5 08:10:30 ubuntu-server sshd[1225]: Failed password for invalid user admin from 192.168.1.10 port 40003 ssh2
+Aug  5 08:10:45 ubuntu-server sshd[1225]: Failed password for invalid user root from 192.168.1.10 port 40004 ssh2
+Aug  5 08:11:00 ubuntu-server sshd[1225]: Failed password for invalid user root from 192.168.1.10 port 40005 ssh2
+Aug  5 08:11:15 ubuntu-server sshd[1225]: Failed password for invalid user ubuntu from 192.168.1.10 port 40006 ssh2
+Aug  5 08:11:30 ubuntu-server sshd[1225]: Failed password for invalid user ubnt from 192.168.1.10 port 40007 ssh2
+Aug  5 08:12:00 ubuntu-server sshd[1230]: Accepted password for ubuntu from 192.168.1.20 port 51111 ssh2
+Aug  5 08:12:01 ubuntu-server sshd[1230]: pam_unix(sshd:session): session opened for user ubuntu by (uid=1000)
+Aug  5 08:15:40 ubuntu-server sshd[1245]: Failed password for root from 10.0.0.15 port 39982 ssh2
+Aug  5 08:16:10 ubuntu-server sshd[1245]: Accepted password for root from 10.0.0.15 port 39999 ssh2
+Aug  5 08:16:11 ubuntu-server sshd[1245]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Aug  5 08:20:05 ubuntu-server sshd[1260]: Invalid user postgres from 172.16.4.21 port 60124 ssh2
+Aug  5 08:20:07 ubuntu-server sshd[1260]: Failed password for invalid user postgres from 172.16.4.21 port 60124 ssh2
